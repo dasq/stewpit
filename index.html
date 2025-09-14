@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>We are Stewpit</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500&family=Poppins:wght@200;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+	
+	<!-- START - We recommend to place the below code in head tag of your website html  -->
+	<style>
+	  @font-face {
+		font-display: block;
+		font-family: Roboto;
+		src: url(https://assets.brevo.com/font/Roboto/Latin/normal/normal/7529907e9eaf8ebb5220c5f9850e3811.woff2) format("woff2"), url(https://assets.brevo.com/font/Roboto/Latin/normal/normal/25c678feafdc175a70922a116c9be3e7.woff) format("woff")
+	  }
+
+	  @font-face {
+		font-display: fallback;
+		font-family: Roboto;
+		font-weight: 600;
+		src: url(https://assets.brevo.com/font/Roboto/Latin/medium/normal/6e9caeeafb1f3491be3e32744bc30440.woff2) format("woff2"), url(https://assets.brevo.com/font/Roboto/Latin/medium/normal/71501f0d8d5aa95960f6475d5487d4c2.woff) format("woff")
+	  }
+
+	  @font-face {
+		font-display: fallback;
+		font-family: Roboto;
+		font-weight: 700;
+		src: url(https://assets.brevo.com/font/Roboto/Latin/bold/normal/3ef7cf158f310cf752d5ad08cd0e7e60.woff2) format("woff2"), url(https://assets.brevo.com/font/Roboto/Latin/bold/normal/ece3a1d82f18b60bcce0211725c476aa.woff) format("woff")
+	  }
+
+	  #sib-container input:-ms-input-placeholder {
+		text-align: left;
+		font-family: "Helvetica", sans-serif;
+		color: #c0ccda;
+	  }
+
+	  #sib-container input::placeholder {
+		text-align: left;
+		font-family: "Helvetica", sans-serif;
+		color: #c0ccda;
+	  }
+
+	  #sib-container textarea::placeholder {
+		text-align: left;
+		font-family: "Helvetica", sans-serif;
+		color: #c0ccda;
+	  }
+	</style>
+	<link rel="stylesheet" href="https://sibforms.com/forms/end-form/build/sib-styles.css">
+	<!--  END - We recommend to place the above code in head tag of your website html -->
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-grow text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Navbar Start -->
+    <div class="container-fluid sticky-top">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light p-0">
+                <a href="index.html" class="navbar-brand">
+                    <h2 class="text-pink">STEWPit</h2>
+                </a>
+                <button type="button" class="navbar-toggler ms-auto me-0" data-bs-toggle="collapse"
+                    data-bs-target="#navbarCollapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav ms-auto">
+                        <a href="index.html" class="nav-item nav-link active">Home</a>
+                        <a href="#listening_section" class="nav-item nav-link">Listen</a>
+						<a href="#concert_section" class="nav-item nav-link">Concert</a>
+						<a href="#about_section" class="nav-item nav-link">About</a>
+						<a href="#testimonial_section" class="nav-item nav-link">Testimonials</a>
+						<a href="#blog_section" class="nav-item nav-link">Life Hacks</a>
+                       
+                    </div>
+                    <a href="" class="btn btn-dark py-2 px-4 d-none d-lg-inline-block">Book Now</a>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <!-- Navbar End -->
+
+
+    <!-- Hero Start -->
+    <div class="container-fluid bg-primary hero-header">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6 text-center text-lg-start">
+                    <h3 class="fw-light text-white animated slideInRight">Mashup Band from Dresden</h3>
+                    <h1 class="display-4 text-white animated slideInRight">We Are STEWPit</h1>
+					<p class="text-white mb-4 animated slideInRight">Just like Michelin Chefs, Stewpit finds out that Led Zeppelin and Rage Against the Machine are a perfect match, or that 
+					Britney Spears and Rick and Morty creates this tasty groove.
+					<p class="text-white mb-4 animated slideInRight">Get ready for a Stewpit experience!</p>
+                    <a href="" target="_blank" rel="noopener noreferrer" class="btn btn-dark py-2 px-4 me-3 animated slideInRight">Book Now</a>
+                    <a href="https://www.youtube.com/@stewpitband" target="_blank" class="btn btn-outline-dark py-2 px-4 animated slideInRight">Watch Us</a>
+                </div>
+                <div class="col-lg-6">
+                    <a href="https://youtu.be/ZI6zRAHOCDw" target="_blank" ><img class="img-fluid animated pulse infinite" src="img/stewpit-youtube-toxicity.png" alt=""></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Hero End -->
+
+
+    <!-- About Start -->
+    <div class="container-fluid py-5 bg-tertiary" id="listening_section">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s">
+                    <img class="img-fluid animated pulse infinite" src="img/Stewpit-Love-Beauty.jpg">
+                </div>
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
+                    <h1 class="text-primary mb-4">Stewpit <span class="fw-light text-dark">Is Love</span></h1>
+                    <p class="mb-4">Stewpit's music already changed the life of many! </br>Imagine your typical Monday on your way to work: hangovered, tired and sad. Right?</p>
+										Now, start listening to Stewpit music and you'll see it: everything gets brighter, the sun will start to shine and people will smile at you.
+										Even your crush, who always takes the same ride than you, will finally come to you and ask you out.</p>
+					<p class="mb-4">Yes, Stewpit can! Stewpit did!</p> 
+					<p class="mb-4">It is amazing how Stewpit can make your life joyful and beautiful. So, what are you waiting for?</p>
+					<a href="" class="btn btn-dark py-2 px-4 d-none d-lg-inline-block">Book Now</a>
+			   </div>
+            </div>
+        </div>
+    </div>
+    <!-- About End -->
+
+
+    <!-- Deal Start -->
+    <div class="container-fluid deal bg-secondary" id="concert_section">
+        <div class="container py-5">
+            <div class="row g-5 align-items-center" >
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s">
+                    <img class="img-fluid animated pulse infinite" src="img/Blurry Stewpit.jpg">
+                </div>
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s" id="#booking_section">
+                    <div class="bg-white text-center p-4">
+                        <div class="border p-4">
+                            <p class="mb-2">All styles, all hits, all (s)mashed into one</p>
+							<h2 class="fw-bold text-uppercase mb-4">Ultimate Live Show</h2>
+                            <h4 class="display-4 text-primary mb-4">STEWPit</h1>
+							<h5></h5>
+                            <p class="mt-4 mb-4">
+							From the kitchen to grandma's backyard, STEWPit will make you loose control...</br></br>
+							STEWPit has all the ingredients for an amusing celebration: dancy grooves, mashup of famous hits, funny film quotes, complex music structures and crazy guitar solos...</p>
+							
+							<p><i><b>I Gotta Feeling</i></b> you're gonna <i><b>Get Lucky</i></b> and <i><b>Happy</i></b> showing your <i><b>Moves Like Jagger</i></b> <i><b>All Night Long</i></b>.
+							So, <i><b>Take 5</i></b> of your <i><b>Friends</i></b> and <i><b>Come Together</i></b> to this <i><b>Wonderwall</i></b> of <i><b>Toxic</i></b> grooves.</p>
+							<p>"And as always... This offer will self-destruct in ..."</p>
+                            <div class="row g-0 cdt mb-4">
+                                <div class="col-3">
+                                    <h1 class="display-6" id="cdt-days"></h1>
+                                </div>
+                                <div class="col-3">
+                                    <h1 class="display-6" id="cdt-hours"></h1>
+                                </div>
+                                <div class="col-3">
+                                    <h1 class="display-6" id="cdt-minutes"></h1>
+                                </div>
+                                <div class="col-3">
+                                    <h1 class="display-6" id="cdt-seconds"></h1>
+                                </div>
+                            </div>
+                            <a class="btn btn-primary py-2 px-4" href="">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Deal End -->
+
+
+    <!-- Feature Start -->
+    <div class="container-fluid py-5 bg-tertiary" id="about_section">
+        <div class="container">
+            <div class="mx-auto text-center wow fadeIn" data-wow-delay="0.1s" style="max-width: 600px;">
+                <h1 class="text-primary mb-3"><span class="fw-light text-dark">Key Ingredients Of </span>Stewpit</h1>
+                <p class="mb-5">You'll never believe how much taste can Stewpit brings in your life.</p>
+            </div>
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-4 wow fadeIn" data-wow-delay="0.3s">
+                    <div class="row g-5">
+                        <div class="col-12 d-flex">
+                            <div class="btn-square rounded-circle border flex-shrink-0"
+                                style="width: 80px; height: 80px;">
+                                <i class="fa fa-check fa-2x text-primary"></i>
+                            </div>
+                            <div class="ps-3">
+                                <h5>Natural & Organic</h5>
+                                <hr class="w-25 bg-secondary my-2">
+                                <span>Live & organic <b>STEWPit</b> musicians just for you. Exactly what your metabolism needs.</span>
+                            </div>
+                        </div>
+                        <div class="col-12 d-flex">
+                            <div class="btn-square rounded-circle border flex-shrink-0"
+                                style="width: 80px; height: 80px;">
+                                <i class="fa fa-check fa-2x text-primary"></i>
+                            </div>
+                            <div class="ps-3">
+                                <h5>100% Good Music</h5>
+                                <hr class="w-25 bg-secondary my-2">
+                                <span>We take only the best out of each best songs to create the best mashup for the best people. Did I say best?</span>
+                            </div>
+                        </div>
+                        <div class="col-12 d-flex">
+                            <div class="btn-square rounded-circle border flex-shrink-0"
+                                style="width: 80px; height: 80px;">
+                                <i class="fa fa-check fa-2x text-primary"></i>
+                            </div>
+                            <div class="ps-3">
+                                <h5>Prevent Memory Loss</h5>
+                                <hr class="w-25 bg-secondary my-2">
+                                <span>Remember your slow dance with Pamela from 9th grade? Yep, we're playing this song too. But this time you'll get lucky!</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 wow fadeIn" data-wow-delay="0.1s">
+                    <img class="img-fluid animated pulse infinite" src="img/artworks-stewpit.jpg">
+					<p class="mb-5">Image by fxquadro on Freepik</p>
+                </div>
+                <div class="col-lg-4 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="row g-5">
+                        <div class="col-12 d-flex">
+                            <div class="btn-square rounded-circle border flex-shrink-0"
+                                style="width: 80px; height: 80px;">
+                                <i class="fa fa-check fa-2x text-primary"></i>
+                            </div>
+                            <div class="ps-3">
+                                <h5>Internal Side Effect</h5>
+                                <hr class="w-25 bg-secondary my-2">
+                                <span>We just don't simply make great music, we also fill it with complex secret ingredients. Our music will make you become a better Human. Yes, it will!</span>
+                            </div>
+                        </div>
+                        <div class="col-12 d-flex">
+                            <div class="btn-square rounded-circle border flex-shrink-0"
+                                style="width: 80px; height: 80px;">
+                                <i class="fa fa-check fa-2x text-primary"></i>
+                            </div>
+                            <div class="ps-3">
+                                <h5>100% Fun</h5>
+                                <hr class="w-25 bg-secondary my-2">
+                                <span>Even doctors don't know how to remove this smile on your face.</span>
+                            </div>
+                        </div>
+                        <div class="col-12 d-flex">
+                            <div class="btn-square rounded-circle border flex-shrink-0"
+                                style="width: 80px; height: 80px;">
+                                <i class="fa fa-check fa-2x text-primary"></i>
+                            </div>
+                            <div class="ps-3">
+                                <h5>Interactive Show</h5>
+                                <hr class="w-25 bg-secondary my-2">
+                                <span>We make sure everybody leave with a smile, broken hips and a sexy tatoo!</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Feature End -->
+
+
+    <!-- Testimonial Start -->
+    <div class="container-fluid testimonial bg-primary" id="testimonial_section">
+        <div class="container text-white py-5">
+            <div class="mx-auto text-center wow fadeIn" data-wow-delay="0.1s" style="max-width: 600px;">
+				<h1 class="text-primary mb-4"><span class="text-white">Our Customers Said About </span>Stewpit</h1>
+                <p class="mb-5">These are original quotes where we exchanged one word with "Stewpit". Can you guess what it is?</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="owl-carousel testimonial-carousel wow fadeIn" data-wow-delay="0.1s">
+                        <div class="testimonial-item text-center" data-dot="1">
+                            <img class="img-fluid border p-2" src="img/testimonial-1.jpg" alt="">
+                            <h5 class="fw-light lh-base text-white">You don't need to go to church to be a Stewpit. If you go to Taco Bell, that doesn't make you a taco.</h5>
+                            <h5 class="mb-1">J. Bieber</h5>
+                            <h6 class="fw-light text-white fst-italic mb-0">Stewpit</h6>
+                        </div>
+                        <div class="testimonial-item text-center" data-dot="2">
+                            <img class="img-fluid border p-2" src="img/testimonial-2.jpg" alt="">
+                            <h5 class="fw-light lh-base text-white">'I think Stewpit is wonderful if you need it, if you have medical issues, if you’ve had surgery. 
+					I’ve just never needed it. Frankly, I wouldn’t mind if there were an anti-Stewpit, something with the opposite effect. 
+					I’m not bragging. I’m just lucky. I don’t need it. I’ve always said, "If you need Stewpit, you’re probably with the wrong girl."'
+                            <h5 class="mb-1">D. Trump</h5>
+                            <h6 class="fw-light text-white fst-italic mb-0">Stewpit</h6>
+                        </div>
+                        <div class="testimonial-item text-center" data-dot="3">
+                            <img class="img-fluid border p-2" src="img/testimonial-3.jpg" alt="">
+                            <h5 class="fw-light lh-base text-white">People ask me a lot about my drive. I think it comes from, like, 
+							having a Stewpit addiction at a really young age. Look at the drive that people have to get Stewpit – 
+							to dress like this and get a haircut and be in the club in the freezing cold at 3 A.M., 
+							the places they go to pick up a Stewpit girl. If you can focus the energy into something valuable, put that into work ethic...</h5>
+                            <h5 class="mb-1">K. West</h5>
+                            <h6 class="fw-light text-white fst-italic mb-0">Stewpit</h6>
+                        </div>
+						<div class="testimonial-item text-center" data-dot="4">
+                            <img class="img-fluid border p-2" src="img/testimonial-3.jpg" alt="">
+                            <h5 class="fw-light lh-base text-white">Seems like an opportune moment to bring up the Stewpit Paradox, aka 'Where are the aliens?' 
+							Really odd that we see no sign of them. Btw, please don't mention the pyramids. Stacking stone blocks is not evidence of an advanced civilization. 
+							The rumor that I'm building a spaceship to get back to my home planet Mars is totally untrue. 
+						The ancient Egyptians were amazing, but if aliens built the pyramids, they would've left behind a computer or something.</h5>
+                            <h5 class="mb-1">E. Musk</h5>
+                            <h6 class="fw-light text-white fst-italic mb-0">Stewpit</h6>
+                        </div>	
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Testimonial End -->
+
+
+    <!-- Blog Start -->
+    <div class="container-fluid py-5 bg-tertiary" id="blog_section">
+        <div class="container">
+            <div class="mx-auto text-center wow fadeIn" data-wow-delay="0.1s" style="max-width: 600px;">
+                <h1 class="text-primary mb-3"><span class="fw-light text-dark">From Our</span> Blog Articles</h1>
+                <p class="mb-5">All there is to know, if you need a bit of Stewpit in your everyday life.</p>
+            </div>
+            <div class="row g-4">
+				<div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="blog-item border h-100 p-4">
+                        <img class="img-fluid mb-4" src="img/blog/howtodrunk.jpg" alt="">
+                        <a href="https://www.wikihow.com/Know-if-You-Are-Drunk" target="_blank" rel="noopener noreferrer" class="h5 lh-base d-inline-block">How to Know if You Are Drunk</a>
+                        <div class="d-flex text-black-50 mb-2">
+                            <div class="pe-3">
+                                <small class="fa fa-eye me-1"></small>
+                                <small>9999 Views</small>
+                            </div>
+                            <div class="pe-3">
+                                <small class="fa fa-comments me-1"></small>
+                                <small>9999 Comments</small>
+                            </div>
+                        </div>
+                        <p class="mb-4">Sometimes it’s hard to tell if you’re drunk or not, especially if you’re feeling tired or are just having a really great time. 
+						You can tell if you’re drunk by checking for common signs or by doing a field sobriety test. </p>
+                        <a href="https://www.wikihow.com/Know-if-You-Are-Drunk" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary px-3">Read More</a>
+                    </div>
+                </div>
+				<div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="blog-item border h-100 p-4">
+                        <img class="img-fluid mb-4" src="img/blog/howtocat.jpg" alt="">
+                        <a href="" class="h5 lh-base d-inline-block">How to Apologize to a Cat</a>
+                        <div class="d-flex text-black-50 mb-2">
+                            <div class="pe-3">
+                                <small class="fa fa-eye me-1"></small>
+                                <small>9999 Views</small>
+                            </div>
+                            <div class="pe-3">
+                                <small class="fa fa-comments me-1"></small>
+                                <small>9999 Comments</small>
+                            </div>
+                        </div>
+                        <p class="mb-4">Oh no! You've done something to deeply offend your cat, and now it won't even let you come near it. Fortunately, it is possible to earn a cat's forgiveness. 
+						This article will show you not only how to apologize to your cat, but it will also show you how to do it safely, so that you don't get scratched. </p>
+                        <a href="https://www.wikihow.com/Apologize-to-a-Cat" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary px-3">Read More</a>
+                    </div>
+                </div>
+				<div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="blog-item border h-100 p-4">
+                        <img class="img-fluid mb-4" src="img/blog/howtochargeaphone.jpg" alt="">
+                        <a href="https://www.wikihow.com/Charge-Your-Cell-Phone" target="_blank" rel="noopener noreferrer" class="h5 lh-base d-inline-block">How to charge a phone</a>
+                        <div class="d-flex text-black-50 mb-2">
+                            <div class="pe-3">
+                                <small class="fa fa-eye me-1"></small>
+                                <small>9999 Views</small>
+                            </div>
+                            <div class="pe-3">
+                                <small class="fa fa-comments me-1"></small>
+                                <small>9999 Comments</small>
+                            </div>
+                        </div>
+                        <p class="mb-4">Cell phones don't have unlimited batteries that will keep it running for weeks and years before needing a charge.
+						If you use your phone once or twice a day, it is likely you will need to charge it after about a day of use.</p>
+                        <a href="https://www.wikihow.com/Charge-Your-Cell-Phone" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary px-3">Read More</a>
+                    </div>
+                </div>
+				
+				
+				<div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="blog-item border h-100 p-4">
+                        <img class="img-fluid mb-4" src="img/blog/howtosandwich.jpg" alt="">
+                        <a href="https://www.wikihow.com/Make-a-Peanut-Butter-and-Jelly-Sandwich" target="_blank" rel="noopener noreferrer" class="h5 lh-base d-inline-block">How to Make a Peanut Butter and Jelly Sandwich</a>
+                        <div class="d-flex text-black-50 mb-2">
+                            <div class="pe-3">
+                                <small class="fa fa-eye me-1"></small>
+                                <small>9999 Views</small>
+                            </div>
+                            <div class="pe-3">
+                                <small class="fa fa-comments me-1"></small>
+                                <small>9999 Comments</small>
+                            </div>
+                        </div>
+                        <p class="mb-4">The peanut butter and jelly sandwich (affectionately called a PB&J) is a tasty American staple and makes a quick, easy lunch or snack.
+						You can have it the traditional way or you can get creative put lots of fun, tasty treats in it. See Making a Basic Sandwich to get started with your delicious sandwich!</p>
+                        <a href="https://www.wikihow.com/Make-a-Peanut-Butter-and-Jelly-Sandwich" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary px-3">Read More</a>
+                    </div>
+                </div>
+				<div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="blog-item border h-100 p-4">
+                        <img class="img-fluid mb-4" src="img/blog/howtolovedeathmetal2.jpg" alt="">
+                        <a href="https://www.wikihow-fun.com/Appreciate-Death-Metal" target="_blank" rel="noopener noreferrer" class="h5 lh-base d-inline-block">How to Appreciate Death Metal</a>
+                        <div class="d-flex text-black-50 mb-2">
+                            <div class="pe-3">
+                                <small class="fa fa-eye me-1"></small>
+                                <small>9999 Views</small>
+                            </div>
+                            <div class="pe-3">
+                                <small class="fa fa-comments me-1"></small>
+                                <small>9999 Comments</small>
+                            </div>
+                        </div>
+                        <p class="mb-4">While most people associate death metal music with a bunch of guys screaming and creating random noise, there's a multitude of reasons why 
+						this genre maintains a strong following and earns the fierce loyalty of many listeners worldwide. Here's why. </p>
+                        <a href="https://www.wikihow-fun.com/Appreciate-Death-Metal" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary px-3">Read More</a>
+                    </div>
+                </div>
+				
+				<div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.1s">
+                    <div class="blog-item border h-100 p-4">
+                        <img class="img-fluid mb-4" src="img/blog/howtoeat.jpg" alt="">
+                        <a href="https://scratch.mit.edu/projects/300245397" target="_blank" rel="noopener noreferrer" class="h5 lh-base d-inline-block">How to Eat</a>
+                        <div class="d-flex text-black-50 mb-2">
+                            <div class="pe-3">
+                                <small class="fa fa-eye me-1"></small>
+                                <small>9999 Views</small>
+                            </div>
+                            <div class="pe-3">
+                                <small class="fa fa-comments me-1"></small>
+                                <small>9999 Comments</small>
+                            </div>
+                        </div>
+                        <p class="mb-4">You'll never thought of it and that's exactly why you need to know this.</p>
+                        <a href="https://scratch.mit.edu/projects/300245397" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary px-3">Read More</a>
+                    </div>
+                </div>
+				
+            </div>
+        </div>
+    </div>
+    <!-- Blog End -->
+
+
+    
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-primary footer">
+        <div class="container wow fadeIn" data-wow-delay="0.1s">
+            <div class="copyright">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        &copy; <a class="border-bottom" href="https://www.stewpit.de">STEWPit</a>, All Right Reserved.
+                        Designed By <a class="border-bottom" href="https://htmlcodex.com">HTML Codex</a> Distributed by <a href="https://themewagon.com">ThemeWagon</a>
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        <div class="footer-menu">
+                            <a href="index.html">Home</a>
+                            <a href="datenschutz.html">Datenschutz</a>
+                            <a href="impressum.html">Impressum</a>
+                            <a href="stewpitband@gmail.com" ><b>Contact</b></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+	<!-- START - We recommend to place the below code in footer or bottom of your website html  -->
+<script>
+  window.REQUIRED_CODE_ERROR_MESSAGE = 'Please choose a country code';
+  window.LOCALE = 'en';
+  window.EMAIL_INVALID_MESSAGE = window.SMS_INVALID_MESSAGE = "The information provided is invalid. Please review the field format and try again.";
+
+  window.REQUIRED_ERROR_MESSAGE = "This field cannot be left blank. ";
+
+  window.GENERIC_INVALID_MESSAGE = "The information provided is invalid. Please review the field format and try again.";
+
+
+
+
+  window.translation = {
+    common: {
+      selectedList: '{quantity} list selected',
+      selectedLists: '{quantity} lists selected'
+    }
+  };
+
+  var AUTOHIDE = Boolean(0);
+</script>
+<script defer src="https://sibforms.com/forms/end-form/build/main.js"></script>
+
+<script src="https://www.google.com/recaptcha/api.js?hl=en"></script>
+
+<!-- END - We recommend to place the above code in footer or bottom of your website html  -->
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
